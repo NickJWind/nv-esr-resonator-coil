@@ -1,0 +1,14 @@
+# MATLAB
+*.asv
+*.mat
+slprj/
+*.slxc
+
+# Python
+__pycache__/
+.venv/
+
+# OS / OneDrive
+desktop.ini
+Thumbs.db
+.DS_Store
